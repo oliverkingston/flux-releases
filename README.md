@@ -2,7 +2,7 @@
 
 Downloads for the Flux app. Installed copies update themselves from here.
 
-Current version: 0.1.0 (build 3072)
+Current version: 0.1.0 (build 3073)
 
 - [Android phone](https://raw.githubusercontent.com/oliverkingston/flux-releases/live/Flux-phone.apk)
 - [Fire TV and 32-bit Android](https://raw.githubusercontent.com/oliverkingston/flux-releases/live/Flux-firetv.apk)
