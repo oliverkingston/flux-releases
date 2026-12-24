@@ -1,0 +1,22 @@
+{
+  "build": 3073,
+  "version": "0.1.0",
+  "targets": {
+    "android-arm": {
+      "file": "Flux-android-arm-3073.apk",
+      "size": 16166994,
+      "sha256": "117fdd19ca76968f8ab025ae0ebdb2343695a064ec7bbb6987f7fe2bede60154"
+    },
+    "android-arm64": {
+      "file": "Flux-android-arm64-3073.apk",
+      "size": 16820722,
+      "sha256": "5a3de1b50b7b552980e27a4798c25e810b0ff5045ae1a6e748d0a86554ca707e"
+    },
+    "macos": {
+      "file": "Flux-macos-3073.zip",
+      "size": 21273215,
+      "sha256": "027cf954e40fb9f2cf1b60585c42336672e71ca61fa58606a2bc303e13a35cb6",
+      "edSignature": "49X1aXoxMZMdFkNHfzUBV6cDvzgsSC53C6OTUo/xNKpIZh/cawZYPgwAuW1Ry4DlKKXWufOWlmXQlJQLRqpTBg=="
+    }
+  }
+}
